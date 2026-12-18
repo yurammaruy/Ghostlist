@@ -5,6 +5,9 @@ on:
     branches: [main]
   pull_request:
 
+env:
+  DALAMUD_HOME: /tmp/dalamud
+
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -13,6 +16,10 @@ jobs:
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x   # match the SDK used by goatcorp/SamplePlugin
+      - name: Download Dalamud
+        run: |
+          wget https://goatcorp.github.io/dalamud-distrib/latest.zip -O /tmp/dalamud.zip
+          unzip -q /tmp/dalamud.zip -d "$DALAMUD_HOME"
       - name: Build
         run: dotnet build Ghostlist/Ghostlist.csproj -c Release
       - name: Upload package
