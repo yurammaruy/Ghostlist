@@ -1,0 +1,13 @@
+{
+  "Author": "yurammaruy",
+  "Name": "Ghostlist",
+  "InternalName": "Ghostlist",
+  "Punchline": "See who ghosted you. Clean up your friend list.",
+  "Description": "Ghostlist reads your friend list, shows how long each friend has been offline, and lets you remove inactive friends with a confirmation step. Open it with /ghostlist.",
+  "Tags": ["friends", "friend list", "social", "utility", "cleanup"],
+  "RepoUrl": "https://github.com/yurammaruy/Ghostlist",
+  "IconUrl": "https://raw.githubusercontent.com/yurammaruy/Ghostlist/main/Ghostlist/images/icon.png",
+  "CategoryTags": ["utility"],
+  "LoadPriority": 0,
+  "AcceptsFeedback": true
+}

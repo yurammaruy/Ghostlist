@@ -1,0 +1,23 @@
+<Project Sdk="Dalamud.NET.Sdk/13.1.0">
+  <!--
+    The SDK version above must match the current Dalamud API level.
+    Check https://github.com/goatcorp/SamplePlugin for the version it uses today
+    and copy it here (also bump TargetFramework if the sample did).
+  -->
+  <PropertyGroup>
+    <Version>0.1.0.0</Version>
+    <Description>See how long your FFXIV friends have been offline and remove the ghosts.</Description>
+    <PackageProjectUrl>https://github.com/yurammaruy/Ghostlist</PackageProjectUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <IsPackable>false</IsPackable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="images\icon.png">
+      <Link>images\icon.png</Link>
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <Visible>false</Visible>
+    </Content>
+  </ItemGroup>
+</Project>
